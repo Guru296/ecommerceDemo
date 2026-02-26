@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    background-color: orange;
+    height: 42px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.navigation{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap: 40px;
+    
+}
+
+.navigation li a{
+    text-decoration: none;
+    color: black;
+}
+#searchBar{
+    padding: 6px 16px;
+    width: 250px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+}
+
+#searchBar:focus{
+    border: 1px solid #555;
+}
+
+
+#cart-logo{
+    height: 20px;
+    width: 20px;
+}
+
+.cnt{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 20px;
+}
+.card{
+    background-color: rgb(237, 225, 206);
+    width: 400px;
+    height: 500px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.card img{
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+}
+.Add-to-Cart{
+    padding: 8px 16px ;
+    border: none;
+    border-radius: 6px;
+    background-color: orange;
+}
+
+.buy-now{
+    padding: 8px 16px ;
+    border: none;
+    border-radius: 6px;
+    background-color: rgb(195, 192, 192);
+}
+
+@media (max-width:576px){
+    .card{
+        width: 90%;
+    }
+}
+@media (min-width:577px) and (max-width:976px){
+    
+}
+
+@media (min-width:977px){
+
+}
